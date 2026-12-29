@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,98 +6,361 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#08090d">
   <meta name="description" content="A little universe dedicated to Bhavani Shankar — Project 3000.">
+
   <title>PROJECT 3000 | For Bhavani Shankar</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="./style.css">
+
+  <style>
+    /* Ensure hidden letter content stays hidden until opened */
+    [hidden] {
+      display: none !important;
+    }
+  </style>
 </head>
+
 <body>
+
   <div class="scanlines" aria-hidden="true"></div>
   <div class="ambient ambient-one" aria-hidden="true"></div>
   <div class="ambient ambient-two" aria-hidden="true"></div>
 
   <header class="topbar">
-    <a class="brand" href="#home" aria-label="Project 3000 home"><span class="brand-mark">◉</span> PROJECT <b>3000</b></a>
+    <a class="brand" href="#home" aria-label="Project 3000 home">
+      <span class="brand-mark">◉</span>
+      PROJECT <b>3000</b>
+    </a>
     <span class="top-note">A TRANSMISSION FROM YOUR FAVOURITE HUMAN</span>
   </header>
 
   <main>
+
+    <!-- HERO SECTION -->
+
     <section class="hero" id="home">
+
       <div class="hero-copy">
-        <div class="eyebrow"><span></span> CLASSIFIED · PERSONAL MESSAGE</div>
-        <h1>Some heroes<br>don't wear a <em>cape.</em></h1>
-        <p class="hero-sub">Some just walk into your life, stand beside you, and quietly make everything feel a little less heavy.</p>
+
+        <div class="eyebrow">
+          <span></span> CLASSIFIED · PERSONAL MESSAGE
+        </div>
+
+        <h1>
+          Some heroes<br>
+          don't wear a <em>cape.</em>
+        </h1>
+
+        <p class="hero-sub">
+          Some just walk into your life, stand beside you, and quietly make everything feel a little less heavy.
+        </p>
+
         <div class="hero-recipient">
           <span>THIS ONE IS FOR</span>
           <strong>BHAVANI SHANKAR<span class="gold">.</span></strong>
         </div>
-        <button class="primary-btn" id="beginBtn" type="button"><span class="btn-icon">✦</span> INITIATE YOUR SURPRISE <span class="arrow">↗</span></button>
+
+        <button class="primary-btn" id="beginBtn" type="button">
+          <span class="btn-icon">✦</span>
+          INITIATE YOUR SURPRISE
+          <span class="arrow">↗</span>
+        </button>
+
       </div>
+
+      <!-- REACTOR -->
 
       <div class="reactor-stage" aria-label="Original futuristic glowing energy core illustration">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="orbit orbit-c"></div>
+
         <div class="reactor-halo"></div>
+
         <div class="reactor">
-          <div class="reactor-ring ring-outer"></div><div class="reactor-ring ring-mid"></div>
-          <div class="reactor-core"><span>3000</span></div>
+          <div class="reactor-ring ring-outer"></div>
+          <div class="reactor-ring ring-mid"></div>
+
+          <div class="reactor-core">
+            <span>3000</span>
+          </div>
         </div>
-        <div class="reactor-caption"><span class="pulse"></span> HEART REACTOR · ONLINE</div>
-        <div class="float-tag tag-top">LOYALTY // 100%</div>
-        <div class="float-tag tag-bottom">BROTHERHOOD // UNLIMITED</div>
+
+        <div class="reactor-caption">
+          <span class="pulse"></span>
+          HEART REACTOR · ONLINE
+        </div>
+
+        <div class="float-tag tag-top">
+          LOYALTY // 100%
+        </div>
+
+        <div class="float-tag tag-bottom">
+          BROTHERHOOD // UNLIMITED
+        </div>
+
       </div>
-      <div class="hero-foot"><span>ONE OF A KIND</span><span>NO REPLACEMENTS. EVER.</span><span>EST. COLLEGE DAYS</span></div>
+
+      <div class="hero-foot">
+        <span>ONE OF A KIND</span>
+        <span>NO REPLACEMENTS. EVER.</span>
+        <span>EST. COLLEGE DAYS</span>
+      </div>
+
     </section>
+
+
+    <!-- MESSAGE SECTION -->
 
     <section class="chapter" id="message">
-      <div class="chapter-label">01 / THE TRANSMISSION</div>
-      <div class="chapter-heading">
-        <p class="mini-kicker">A MESSAGE THAT DESERVES MORE THAN A CHAT</p>
-        <h2>For the brother<br><em>I never expected to find.</em></h2>
-        <p class="chapter-intro">I could have told you all of this like I always do. But apparently, some things deserve their own paragraph. So here it is — in a place made just for you.</p>
+
+      <div class="chapter-label">
+        01 / THE TRANSMISSION
       </div>
 
-      <button class="letter-card" id="letterCard" type="button" aria-expanded="false" aria-controls="letterPanel">
+      <div class="chapter-heading">
+
+        <p class="mini-kicker">
+          A MESSAGE THAT DESERVES MORE THAN A CHAT
+        </p>
+
+        <h2>
+          For the brother<br>
+          <em>I never expected to find.</em>
+        </h2>
+
+        <p class="chapter-intro">
+          I could have told you all of this like I always do. But apparently, some things deserve their own paragraph. So here it is — in a place made just for you.
+        </p>
+
+      </div>
+
+
+      <!-- CLICKABLE ENVELOPE -->
+
+      <button
+        class="letter-card"
+        id="letterCard"
+        type="button"
+        aria-expanded="false"
+        aria-controls="letterPanel"
+        aria-label="Open your personal letter"
+      >
+
         <span class="letter-glow"></span>
+
         <span class="envelope-back"></span>
+
         <span class="letter-paper">
+
           <span class="paper-seal">✦</span>
-          <span class="paper-title">A LETTER FOR YOU</span>
-          <span class="paper-sub">Open when you're ready, buddybro.</span>
+
+          <span class="paper-title">
+            A LETTER FOR YOU
+          </span>
+
+          <span class="paper-sub">
+            Open when you're ready, buddybro.
+          </span>
+
           <span class="paper-line"></span>
-          <span class="paper-sign">— always, your sister</span>
+
+          <span class="paper-sign">
+            — always, your sister
+          </span>
+
         </span>
-        <span class="envelope-front"></span><span class="envelope-flap"></span>
-        <span class="open-hint">CLICK TO OPEN <span>↗</span></span>
+
+        <span class="envelope-front"></span>
+        <span class="envelope-flap"></span>
+
+        <span class="open-hint">
+          CLICK TO OPEN <span>↗</span>
+        </span>
+
       </button>
 
+
+      <!-- LETTER CONTENT -->
+
       <div class="letter-panel" id="letterPanel" hidden>
-        <div class="letter-topline"><span>PERSONAL · UNREDACTED</span><span>FOR BHAVANI SHANKAR</span></div>
+
+        <div class="letter-topline">
+          <span>PERSONAL · UNREDACTED</span>
+          <span>FOR BHAVANI SHANKAR</span>
+        </div>
+
         <article class="letter-content">
-          <p class="salutation">Heyyy buddybro,</p>
-          <p>I honestly don't know where to begin, because how am I supposed to fit a person like you into a few paragraphs? I tell you these things all the time, and you already know how much you mean to me. But since you insisted that a paragraph is important, here I am, giving you an entire little universe instead.</p>
-          <p>Out of all the people college has brought into my life, you are one of the most beautiful things that has happened to me. You became much more than a friend or a senior or someone I casually talk to. You became my brother — the kind I didn't know I was going to find. There are days when life feels unnecessarily difficult, when I carry things quietly and don't even know how to explain what is going on inside me. Somehow, your presence makes those days easier. You have been one of my biggest sources of peace, happiness and support. You are a major reason I have been able to move through so many moments without feeling completely alone.</p>
-          <p>I have seen different versions of you. I know you had your ego and your walls in the beginning, but I have also seen how much you have changed. The maturity, the understanding, the way you handle things now — I genuinely respect that. You are brilliant, a topper, a tech person with that curious mind of yours, and someone who can figure out so many things. But what makes you special to me is not just what you achieve. It is the person you are becoming, and the place you have made for yourself in my life.</p>
-          <p>I may not always say it perfectly, and sometimes I might not even know how to show it, but I hold you at a very high place in my heart. The effect you have created in my college timeline is something I can never explain completely. Those memories, those conversations, the random moments, the support, the laughter — nobody can recreate them, and nobody can take your place in them. You are the best in your own version of my life. Not because you have to be perfect, but because you are <em>you</em>.</p>
-          <p>And listen carefully, buddybro. I know there are times when you feel like you have nobody, or that people might eventually leave. I cannot promise that life will always be easy, but I want you to know this: you don't have to face every difficult thing alone. You have me. You can talk to me, be quiet with me, be annoyed, be confused, or simply exist without pretending to be okay. I am not here only for your happy days. I want to be there in the difficult ones too. You don't have to earn that place by being useful, strong, successful or cheerful. You already have it.</p>
-          <p>So, to my Iron Man fan, my techy topper, my sometimes-stubborn-but-now-much-wiser buddybro: thank you for being one of the safest and happiest parts of my college life. If I could choose one person to keep as a brother from this chapter of my life, I would choose you without a second thought. And if the universe ever tries to make you forget your worth, I hope this little page reminds you that someone out here is genuinely grateful that you exist.</p>
-          <p class="final-line">You are irreplaceable in my timeline, Bhavani. Always remember that.</p>
-          <p class="signoff">With so much love,<br><strong>Your sister, always. ❤️</strong></p>
+
+          <p class="salutation">
+            Heyyy buddybro,
+          </p>
+
+          <p>
+            I honestly don't know where to begin, because how am I supposed to fit a person like you into a few paragraphs? I tell you these things all the time, and you already know how much you mean to me. But since you insisted that a paragraph is important, here I am, giving you an entire little universe instead.
+          </p>
+
+          <p>
+            Out of all the people college has brought into my life, you are one of the most beautiful things that has happened to me. You became much more than a friend or a senior or someone I casually talk to. You became my brother — the kind I didn't know I was going to find. There are days when life feels unnecessarily difficult, when I carry things quietly and don't even know how to explain what is going on inside me. Somehow, your presence makes those days easier. You have been one of my biggest sources of peace, happiness and support. You are a major reason I have been able to move through so many moments without feeling completely alone.
+          </p>
+
+          <p>
+            I have seen different versions of you. I know you had your ego and your walls in the beginning, but I have also seen how much you have changed. The maturity, the understanding, the way you handle things now — I genuinely respect that. You are brilliant, a topper, a tech person with that curious mind of yours, and someone who can figure out so many things. But what makes you special to me is not just what you achieve. It is the person you are becoming, and the place you have made for yourself in my life.
+          </p>
+
+          <p>
+            I may not always say it perfectly, and sometimes I might not even know how to show it, but I hold you at a very high place in my heart. The effect you have created in my college timeline is something I can never explain completely. Those memories, those conversations, the random moments, the support, the laughter — nobody can recreate them, and nobody can take your place in them. You are the best in your own version of my life. Not because you have to be perfect, but because you are <em>you</em>.
+          </p>
+
+          <p>
+            And listen carefully, buddybro. I know there are times when you feel like you have nobody, or that people might eventually leave. I cannot promise that life will always be easy, but I want you to know this: you don't have to face every difficult thing alone. You have me. You can talk to me, be quiet with me, be annoyed, be confused, or simply exist without pretending to be okay. I am not here only for your happy days. I want to be there in the difficult ones too. You don't have to earn that place by being useful, strong, successful or cheerful. You already have it.
+          </p>
+
+          <p>
+            So, to my Iron Man fan, my techy topper, my sometimes-stubborn-but-now-much-wiser buddybro: thank you for being one of the safest and happiest parts of my college life. If I could choose one person to keep as a brother from this chapter of my life, I would choose you without a second thought. And if the universe ever tries to make you forget your worth, I hope this little page reminds you that someone out here is genuinely grateful that you exist.
+          </p>
+
+          <p class="final-line">
+            You are irreplaceable in my timeline, Bhavani. Always remember that.
+          </p>
+
+          <p class="signoff">
+            With so much love,<br>
+            <strong>Your sister, always. ❤️</strong>
+          </p>
+
         </article>
-        <div class="letter-bottom"><span>END OF TRANSMISSION</span><span>3000 — AND BEYOND</span></div>
+
+        <div class="letter-bottom">
+          <span>END OF TRANSMISSION</span>
+          <span>3000 — AND BEYOND</span>
+        </div>
+
       </div>
+
     </section>
+
+
+    <!-- CLOSING SECTION -->
 
     <section class="closing">
+
       <div class="closing-core">✦</div>
-      <p class="mini-kicker">A FINAL REMINDER</p>
-      <h2>Even heroes need<br><em>someone in their corner.</em></h2>
-      <p>Whenever you forget, come back to this page. Your place in my life is not up for replacement.</p>
-      <div class="closing-sign">YOUR BUDDYBRO'S SISTER <span>♡</span></div>
+
+      <p class="mini-kicker">
+        A FINAL REMINDER
+      </p>
+
+      <h2>
+        Even heroes need<br>
+        <em>someone in their corner.</em>
+      </h2>
+
+      <p>
+        Whenever you forget, come back to this page. Your place in my life is not up for replacement.
+      </p>
+
+      <div class="closing-sign">
+        YOUR BUDDYBRO'S SISTER <span>♡</span>
+      </div>
+
     </section>
+
   </main>
 
-  <footer><span>PROJECT 3000</span><span>MADE WITH LOVE · NOT STARK INDUSTRIES</span><span>∞</span></footer>
-  <script src="./script.js"></script>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <span>PROJECT 3000</span>
+    <span>MADE WITH LOVE · NOT STARK INDUSTRIES</span>
+    <span>∞</span>
+  </footer>
+
+
+  <!-- SELF-CONTAINED INTERACTION SCRIPT -->
+
+  <script type="module">
+
+    const beginBtn = document.getElementById("beginBtn");
+    const messageSection = document.getElementById("message");
+
+    const letterCard = document.getElementById("letterCard");
+    const letterPanel = document.getElementById("letterPanel");
+
+    let openingTimer = null;
+
+    // HERO BUTTON: SCROLL TO MESSAGE
+
+    beginBtn?.addEventListener("click", () => {
+
+      messageSection?.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+
+    });
+
+
+    // ENVELOPE: OPEN AND REVEAL LETTER
+
+    letterCard?.addEventListener("click", () => {
+
+      const isOpening = !letterCard.classList.contains("open");
+
+      // Clear any previous animation timer
+      if (openingTimer !== null) {
+        window.clearTimeout(openingTimer);
+        openingTimer = null;
+      }
+
+      if (isOpening) {
+
+        // Open envelope
+        letterCard.classList.add("open");
+
+        letterCard.setAttribute(
+          "aria-expanded",
+          "true"
+        );
+
+        // Reveal letter after envelope animation
+        openingTimer = window.setTimeout(() => {
+
+          letterPanel.hidden = false;
+
+          letterPanel.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+          });
+
+          openingTimer = null;
+
+        }, 650);
+
+      } else {
+
+        // Close envelope
+        letterCard.classList.remove("open");
+
+        letterCard.setAttribute(
+          "aria-expanded",
+          "false"
+        );
+
+        // Hide letter
+        letterPanel.hidden = true;
+
+      }
+
+    });
+
+  </script>
+
 </body>
 </html>
