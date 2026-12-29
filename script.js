@@ -1,40 +1,44 @@
-(() => {
-  "use strict";
+﻿document.addEventListener("DOMContentLoaded", () => {
+    const beginBtn = document.getElementById("beginBtn");
+    const messageSection = document.getElementById("message");
+    const letterCard = document.getElementById("letterCard");
+    const letterPanel = document.getElementById("letterPanel");
 
-  const beginBtn = document.getElementById("beginBtn");
-  const messageSection = document.getElementById("message");
-  const letterCard = document.getElementById("letterCard");
-  const letterPanel = document.getElementById("letterPanel");
-
-  if (!beginBtn || !messageSection || !letterCard || !letterPanel) {
-    console.error("Project 3000: a required page element is missing.");
-    return;
-  }
-
-  beginBtn.addEventListener("click", () => {
-    messageSection.scrollIntoView({ behavior: "smooth", block: "start" });
-  });
-
-  let revealTimer = null;
-
-  letterCard.addEventListener("click", () => {
-    const isOpening = !letterCard.classList.contains("open");
-    letterCard.classList.toggle("open", isOpening);
-    letterCard.setAttribute("aria-expanded", String(isOpening));
-
-    if (revealTimer !== null) {
-      window.clearTimeout(revealTimer);
-      revealTimer = null;
+    if (!letterCard || !letterPanel) {
+        console.error("Letter elements not found.");
+        return;
     }
 
-    if (isOpening) {
-      revealTimer = window.setTimeout(() => {
-        letterPanel.hidden = false;
-        letterPanel.scrollIntoView({ behavior: "smooth", block: "start" });
-        revealTimer = null;
-      }, 650);
-    } else {
-      letterPanel.hidden = true;
-    }
-  });
-})();
+    let timer = null;
+
+    beginBtn?.addEventListener("click", () => {
+        messageSection?.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    });
+
+    letterCard.addEventListener("click", () => {
+        const opening = !letterCard.classList.contains("open");
+
+        clearTimeout(timer);
+
+        if (opening) {
+            letterCard.classList.add("open");
+            letterCard.setAttribute("aria-expanded", "true");
+
+            letterPanel.hidden = false;
+
+            requestAnimationFrame(() => {
+                letterPanel.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+            });
+        } else {
+            letterCard.classList.remove("open");
+            letterCard.setAttribute("aria-expanded", "false");
+            letterPanel.hidden = true;
+        }
+    });
+});
