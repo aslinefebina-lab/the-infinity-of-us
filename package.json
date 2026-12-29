@@ -1,0 +1,19 @@
+{
+  "name": "project_3000_bhavani_final",
+  "version": "1.0.0",
+  "description": "A static, responsive friendship tribute website.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
